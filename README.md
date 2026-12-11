@@ -6,6 +6,8 @@ A standalone briefing for your boss, sales engineers and developers: what Perfor
 
 **[Read the full briefing](PERFORMANCE-HUB-BRIEFING.md)** · **[Use the skill](SKILL.md)** · **[Open the demo](https://couchbase-performance-hub-demo.vercel.app/)**
 
+**Version 1.1.0:** [Current full plan](CURRENT-PLAN.md), organized as Pilot, Team, Field and Scale, matching the editable document.
+
 ## Quickest way to use it
 
 Download `PERFORMANCE-HUB-BRIEFING.md` and attach it to your AI conversation. Copy this message:
@@ -28,6 +30,7 @@ For folder-based skill support, keep `SKILL.md` and `references/` together in th
 8. [Evidence, sources and limitations](references/08-evidence-and-sources.md)
 9. [Workloads, measurement and operations](references/09-operations-and-workloads.md)
 10. [FAQ and glossary](references/10-faq.md)
+11. [Hosting by stage](references/11-hosting-by-stage.md)
 
 ## What this package establishes
 

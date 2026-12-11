@@ -1,0 +1,11 @@
+{
+  "version": "1.1.0",
+  "date": "2026-12-11",
+  "tabs": 18,
+  "reference_layers": 11,
+  "broken_relative_links": [],
+  "pdfs": {
+    "Performance-Hub-One-Pager.pdf": "ee39e4717f301a19ff5f45bf01977534a3a969f6fbe61052464214bd71cdd760",
+    "Performance-Hub-Architecture.pdf": "3296f18ecac9908942e21c53b09d141c550ab12efdced49d12a6eede78a42af2"
+  }
+}

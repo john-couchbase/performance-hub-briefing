@@ -44,4 +44,4 @@ Estimate means calculated expectation. Allowance means reserved ceiling, not mon
 
 Report cost per accepted result alongside the frozen acceptance rule. If no result passes, report zero accepted results and total cost rather than a zero cost per success. A cache hit can avoid a new model call but does not eliminate hosting or database cost. Any saving claim needs its workload repeat rate, baseline, scope and measured usage.
 
-Before a pilot, decide the monthly envelope, per-job limit, simultaneous-job limit, retention period, cleanup deadline and owner of overruns. All are open decisions here.
+Before a pilot, decide the monthly envelope, per-job limit, simultaneous-job limit, retention period, cleanup deadline and owner of overruns. The proposed pilot is three users, one heavy job at a time and a $25 per-job cap within the $450 monthly planning envelope. These still need approval of an actual configuration quote. Team and Field costs depend on IT and publishing choices; Scale is quoted per run. None inherits an unlimited pilot allowance.

@@ -1,5 +1,9 @@
 # 7. Delivery and acceptance
 
+## Four-stage rollout
+
+Pilot, Team, Field and Scale are the rollout stages. The steps below describe implementation within that progression, not a second competing roadmap. Stage 1 begins on John’s Vercel account; Stage 2 moves to company-approved hosting after IT confirms the platform. Later-stage costs require separate quotes.
+
 ## Build order
 
 1. Agree one buyer question, workload and evidence schema. Pick synthetic/licensed data and freeze acceptance criteria.

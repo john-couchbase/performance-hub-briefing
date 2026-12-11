@@ -12,12 +12,12 @@ A same-day review by the package owner additionally observed the live UI labelle
 
 | Stage | Purpose | Exit evidence |
 |---|---|---|
-| Browser demo | Explain evidence browsing and the workflow | Clearly labelled local/sample behavior |
-| Shared pilot | Import a measured run and retrieve it across authorized sessions | Source-linked answer, access checks and raw artifact |
-| Managed testing | Submit bounded jobs to isolated workers | Versioned workload, actual job receipts and cleanup proof |
-| Reviewed sharing | Publish selected evidence externally | Approved immutable version, expiry and exclusion tests |
+| 1. Pilot | Three named users, John's Vercel, one shared evidence workflow and bounded job | Sourced answers, access checks, raw artifacts, cost limits and cleanup |
+| 2. Team | Company-approved hosting, identity and real approved sources | Weekly team use, valid reuse and measured monthly cost |
+| 3. Field | Selected reviewed results through company publishing | Exact version, reviewer, date and no private-data exposure |
+| 4. Scale | Larger reproducible tests on isolated temporary targets | Frozen workloads, repeatability, per-run costs and cleanup |
 
-These stages are a proposal, not committed dates or completed deployments. Start with shared evidence and one workload before adding every service.
+These are proposed rollout stages, not completed deployments or a promised four-week delivery. The current browser simulation precedes Stage 1. Read [hosting by stage](11-hosting-by-stage.md) for account ownership, migration and the IT-dependent fallback.
 
 ## Scope and ownership
 

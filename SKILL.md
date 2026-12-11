@@ -5,9 +5,13 @@ description: Explain and review Performance Hub's workload evidence, proposed sh
 
 # Performance Hub briefing
 
-Version 1.0.0. Snapshot: December 11, 2026. An independently maintained project briefing, not an official Couchbase commitment.
+Version 1.1.0. Snapshot: December 11, 2026. An independently maintained project briefing, not an official Couchbase commitment.
 
 Help a manager, developer or sales engineer understand the project without reading everything first. Start with the direct answer and load only the relevant detail. Keep this briefing separate from Compete; do not carry its budget or release status into Performance Hub.
+
+## Current plan and handouts
+
+Read [CURRENT-PLAN.md](CURRENT-PLAN.md) for the synchronized rollout, costs and decisions. It mirrors the editable plan without exposing its private link. The four stages are Pilot, Team, Field and Scale. The architecture and one-page PDFs summarize this same version. For hosting or migration questions, read [Hosting by stage](references/11-hosting-by-stage.md). Detailed implementation references supplement this plan; they do not override its stage names or budget limits.
 
 ## Start with status and evidence
 
